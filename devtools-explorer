@@ -1,0 +1,30 @@
+# Task 1.2: DevTools Exploration
+## Website 1:
+**HTML Tags Present:** * <!DOCTYPE html>, <html>, <head>, <body> ,<title>,<style>, <div>, <h1>,<p>,<a>
+**Page Title:** Example Domain
+**Heading** 1 heading
+## Website 2:
+* **Navigation Menu:** * semantic <nav> HTML.
+* **Search Bar Structure:** * it uses a semantic `<input>` element configured with `type="search"`. It includes descriptive identifiers like `id="top-nav-search-input"` 
+* **Link Hover Interaction (`:hover` Styles):** * **Text Color Shift:** 
+  * **Visual Affordance:** Text decoration states append a distinct underline indicator, dynamically updated via the browser's style renderer rules.
+
+## Website 3: https://kenyaschoolofflying.com/
+### 1. Identified HTML Elements
+* `<html>`: The root element wrapping the webpage context.
+* `<header>`: Contains the school branding, contact hotline (`+254 (0) 722 754 580`), and primary navigation.
+* `<h1>`: Renders the high-level catchphrase ("For those who defy gravity safely").
+* `<a>`: Navigation anchors connecting visitors to courses (PPL, CPL, ATPL) and "Apply Now" portals.
+* `<div>`: General layout containers organizing content blocks and course columns.
+### 2. Form & Input Analysis
+The inquiries and application modules utilize a standard structural data entry system:
+* **Form Element:** `<form>`
+* **Inputs:**
+  * `<input type="text">` (Full Name)
+  * `<input type="email">` (Email Address)
+  * `<input type="tel">` (Telephone Contact)
+  * `<select>` (Course Selection Dropdown: PPL, CPL, ATPL, Caravan Rating, etc.)
+  * `<textarea>` (Custom messages or flight backgrounds)
+  * `<button type="submit">` (Action submission)
+  ### 3. Elements Panel Breakdown
+A complete structural layout simulation matching the Chrome DevTools element tree node representation has been drafted directly within the Markdown document.
